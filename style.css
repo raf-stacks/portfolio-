@@ -1,0 +1,163 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "poppins",sans-serif;
+}
+
+header {
+width: 70%;
+background: rgb(156, 121, 209);
+color: rgb(9, 37, 27);
+height: 100vh;
+}
+
+nav{
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 2% 6%;
+}
+
+.logo{
+font-size: 30px;
+font-weight: bold;
+}
+
+span{
+color: rgb(17, 3, 31);
+}
+
+.navbar ul{
+text-align: right;
+}
+
+.navbar ul li {
+display: inline-block;
+list-style: none;
+padding: 8px 12px;
+}
+
+.navbar ul il a{
+text-decoration: dotted;
+color: brown;
+font-size: 25px;
+transition: 0.5s;
+}
+
+.navbar ul li a:hover{
+color: rgb(205, 156, 96);
+}
+
+.text {
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+padding-top: 90px;
+}
+
+.text h1 {
+
+    font-size: 50px;
+}
+
+.btn {
+display: inline-block;
+padding: 20px 40px;
+margin-top: 50px;
+background: linear-gradient(rgb(96, 96, 154) ,pink);
+text-decoration: none;
+color: rgb(255, 16, 16);
+}
+
+.circle{
+position: relative;
+width: 350px;
+height: 350px;
+right: 40px;
+background: linear-gradient(purble,rgb(96, 96, 154),pink);
+border-radius: 50%;
+margin-left: 107%;
+margin-top: -30%;
+box-shadow: 0 0 90px  #0ec7c4,0 0 40px #237271;
+}
+
+.circle span {
+position: absolute;
+width: 320px;
+height:320px;
+background: #000641;
+border-radius: 50%;
+margin-left: 10px;
+top: 15px;
+left: 3px;
+bottom: 15px;
+overflow: hidden;
+}
+
+.circle span img {
+position: absolute;
+width: 130%;
+height: 120%;
+z-index: 2;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  animation: merry-go-round 10s infinite linear;
+}
+
+.skill {
+  margin: 20px;
+  text-align: center;
+}
+
+.icon-html5 {
+  background-image: url('html.jpeg');
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+}
+
+.icon-css3 {
+  background-image: url('css.png');
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+}
+
+.icon-javascript {
+  background-image: url('js.png');
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+}
+
+.icon-react {
+  background-image: url('react-icon.png');
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+}
+
+.icon-blockchain {
+  background-image: url('blockchain-icon.png');
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+}
+
+@keyframes merry-go-round {
+0%   {transform: (0deg); }
+  50%  {transform: rotate(180deg); }
+  100% {transform: rotate(360deg); }
+}
